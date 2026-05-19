@@ -1,0 +1,2 @@
+# SIGED-certificado-secundaria-autenticacion-AASJ881210HMCLLN01
+AASJ881210HMCLLN01
